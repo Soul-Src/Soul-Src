@@ -3,10 +3,8 @@
 # =============================================================================
 
 github: Soul-Src
-
 custom:
-- "https://github.com/sponsors/Soul-Src"
-- "https://apoia.se/aephos"
+  - "https://apoia.se/aephos"
 
 # =============================================================================
 # Support the development of ABoot and AephOS!
